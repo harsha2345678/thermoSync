@@ -1,0 +1,6 @@
+[
+  "backend/tests/test_api.py::test_auth_register_login_and_rbac",
+  "backend/tests/test_api.py::test_booking_lifecycle_and_cancellation",
+  "backend/tests/test_api.py::test_gps_and_temperature_simulation_and_alerts",
+  "backend/tests/test_api.py::test_truck_owner_and_admin_verification_workflow"
+]
